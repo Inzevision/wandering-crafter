@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a418d3504adfdf4b9d29bec535a332c, type: 3}
+  m_Name: WorldMap
+  m_EditorClassIdentifier: Assembly-CSharp::WanderingCrafter.World.WorldMapSO
+  allLocations:
+  - {fileID: 11400000, guid: 6c2870a0321f504429dd51c633e71135, type: 2}
+  - {fileID: 11400000, guid: 3cd68a23a03054644aac1f3c330c74da, type: 2}
+  - {fileID: 11400000, guid: dac522cc80b9bfe4b88b028496343ae9, type: 2}
+  - {fileID: 11400000, guid: e8361c6d6ca27aa4ab27bb10dcb5ac07, type: 2}
+  - {fileID: 11400000, guid: 24acd01152db0c74695d06d5e107130f, type: 2}
+  - {fileID: 11400000, guid: 1f177f0ffb3e43a468d0726393048a09, type: 2}
+  startLocation: {fileID: 11400000, guid: e8361c6d6ca27aa4ab27bb10dcb5ac07, type: 2}
